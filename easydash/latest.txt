@@ -1,2 +1,9 @@
-build=4
-label=Beta 1
+build=7
+label=Beta 4
+url=https://raw.githubusercontent.com/GrayzeDynamics/GrayzeDynamics/main/easydash/updates/EasyDash-Update-Beta-4.zip
+sha256=4d00792ab73100bac94782d84f1fc71dfdc6d3a2528557ad5c0578b04ff8a6f7
+size=12877613
+note=New layout: the DisplayDash preview is half size on the far left, the screens are in the middle, and the widget picker with the EasyDash options is on the right
+note=Picking a widget no longer needs scrolling up and down: the picker stays at the top of the right column
+note=The UPDATES box now sits with the other options under the widget picker
+note=Your presets and settings are kept as they were
