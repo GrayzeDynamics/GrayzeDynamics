@@ -1,7 +1,8 @@
-build=16
-label=Beta 13
-url=https://raw.githubusercontent.com/GrayzeDynamics/GrayzeDynamics/main/easydash/updates/EasyDash-Update-Beta-13.zip
-sha256=fa6596c049b29053aa3f72b5bccb9f1ee52a0f938280202c7663f3bc8e0aa74f
-size=20523460
-note=Flight Sim: Airspeed, Altitude, Heading, Vertical Speed, Attitude, Gear, Flaps and Engine RPM now use the new animated designs, in blue and black.
+build=17
+label=Beta 14
+url=https://raw.githubusercontent.com/GrayzeDynamics/GrayzeDynamics/main/easydash/updates/EasyDash-Update-Beta-14.zip
+sha256=e162d27b2105ae0cf34c6a56a4bebfc3de48d76e0279173903267fe8573878bd
+size=20895425
+note=Flight Sim: every widget now has an animated design in blue and black.
+note=New: fuel tank (same as Sim Racing), HOTAS throttle lever, side view landing gear, thermometer, dials, brake disc, stopwatch and more.
 note=Your saved presets keep working: the widgets keep their names.
