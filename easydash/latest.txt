@@ -1,7 +1,7 @@
-build=18
-label=Beta 15
-url=https://raw.githubusercontent.com/GrayzeDynamics/GrayzeDynamics/main/easydash/updates/EasyDash-Update-Beta-15.zip
-sha256=abfba8f94c4b7ae59772caaa503410d614789cf89fc424654c24e9b6913ad694
-size=20895486
-note=Settings page: the Sim Racing / Flight Sim / Motion tabs now sit under Widget Labels, across the top of the page.
-note=Nothing else changes: your presets, screens and settings are kept.
+build=19
+label=Beta 16
+url=https://raw.githubusercontent.com/GrayzeDynamics/GrayzeDynamics/main/easydash/updates/EasyDash-Update-Beta-16.zip
+sha256=9748a8d06bbd47c0a5d664ff3bae2fafcc6fe0ba9b9e547189bcbf7dbfd4376d
+size=20938676
+note=Ignition widget: now a side-view toggle switch on a vertical panel. The lever points down when the ignition is OFF and up when it is on, with a red flip guard and an LED.
+note=The picture in the widget picker matches. Your saved presets keep working: the widget keeps its name.
