@@ -1,7 +1,7 @@
-build=19
-label=Beta 16
-url=https://raw.githubusercontent.com/GrayzeDynamics/GrayzeDynamics/main/easydash/updates/EasyDash-Update-Beta-16.zip
-sha256=9748a8d06bbd47c0a5d664ff3bae2fafcc6fe0ba9b9e547189bcbf7dbfd4376d
+build=20
+label=Beta 17
+url=https://raw.githubusercontent.com/GrayzeDynamics/GrayzeDynamics/main/easydash/updates/EasyDash-Update-Beta-17.zip
+sha256=b12b3a436c0efbafc2f3251a5c54572baa385159b107053d40a52f7a5b4d009b
 size=20938676
-note=Ignition widget: now a side-view toggle switch on a vertical panel. The lever points down when the ignition is OFF and up when it is on, with a red flip guard and an LED.
-note=The picture in the widget picker matches. Your saved presets keep working: the widget keeps its name.
+note=Flight Sim throttle: reversed. The lever now starts at the left at 0% and goes to the right at 100% when pushed, and the row of dots lights up from left to right.
+note=Your saved presets keep working: the widget keeps its name.
