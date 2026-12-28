@@ -1,7 +1,7 @@
-build=15
-label=Beta 12
-url=https://raw.githubusercontent.com/GrayzeDynamics/GrayzeDynamics/main/easydash/updates/EasyDash-Update-Beta-12.zip
-sha256=19c20fab4cbd0310d415652ab9c1e46fc2b82ae81ed992f080a6e85607a3f431
-size=20530538
-note=Flight Sim widgets are now blue and black; Motion widgets are green and black.
-note=Jet and car pictures are tinted to match the theme.
+build=16
+label=Beta 13
+url=https://raw.githubusercontent.com/GrayzeDynamics/GrayzeDynamics/main/easydash/updates/EasyDash-Update-Beta-13.zip
+sha256=fa6596c049b29053aa3f72b5bccb9f1ee52a0f938280202c7663f3bc8e0aa74f
+size=20523460
+note=Flight Sim: Airspeed, Altitude, Heading, Vertical Speed, Attitude, Gear, Flaps and Engine RPM now use the new animated designs, in blue and black.
+note=Your saved presets keep working: the widgets keep their names.
